@@ -346,7 +346,7 @@ jQuery(document).ready(() => {
         // new DataTablesCheck().scan(true);
     }
 
-    if (window.location.pathname == '/member-libraries' || window.location.pathname == '/firefox/member-libraries.html') {
+    if (window.location.pathname == '/folio-library-catalogs' || window.location.pathname == '/member-libraries' || window.location.pathname == '/firefox/member-libraries.html') {
         new MemberLibraryPage();
     }
 
