@@ -1,14 +1,12 @@
-name: original
+name: mobius-conference
+version: '1.0'
 type: theme
-description: 'SASS starter kit for a Bootstrap SubTheme.'
-# version: VERSION
+description: 'Mobius Conference Bootstap Subtheme'
 core_version_requirement: ^10.3 || ^11
 base theme: bootstrap
 
 libraries:
-  - original/global-styling
-libraries-override:
-  bootstrap/global-styling: false
+  - mobius_conference/global-styling
 regions:
   top_header: 'Top header'
   top_header_form: 'Top header form'
@@ -33,8 +31,3 @@ regions:
   footer_fourth: 'Footer fourth'
   footer_fifth: 'Footer fifth'
   none: None
-
-# Information added by Drupal.org packaging script on 2025-06-10
-version: '5.0.2'
-project: 'bootstrap'
-datestamp: 1749514451

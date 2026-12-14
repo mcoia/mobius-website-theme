@@ -4,9 +4,9 @@ dependencies:
   module:
     - help
   theme:
-    - original
-id: original_help
-theme: original
+    - mobius_conference
+id: mobius_conference_help
+theme: mobius_conference
 region: highlighted
 weight: -2
 provider: null

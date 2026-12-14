@@ -1,0 +1,40 @@
+<?php
+
+namespace Drupal\mobius_conference\Hook;
+
+use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Hook\Attribute\Hook;
+use Drupal\Core\StringTranslation\StringTranslationTrait;
+
+/**
+ * Hook implementations for mobius_conference.
+ */
+class BootstrapSassHooks {
+  use StringTranslationTrait;
+
+  /**
+   * Implements hook_form_system_theme_settings_alter() for settings form.
+   *
+   * Replace Bootstrap setting options with subtheme ones.
+   */
+  #[Hook('form_system_theme_settings_alter')]
+  public function formSystemThemeSettingsAlter(&$form, FormStateInterface $form_state) {
+    $form['components']['navbar']['bootstrap_navbar_top_background']['#options'] = [
+      'bg-primary' => $this->t('Primary'),
+      'bg-secondary' => $this->t('Secondary'),
+      'bg-light' => $this->t('Light'),
+      'bg-dark' => $this->t('Dark'),
+      'bg-white' => $this->t('White'),
+      'bg-transparent' => $this->t('Transparent'),
+    ];
+    $form['components']['navbar']['bootstrap_navbar_background']['#options'] = [
+      'bg-primary' => $this->t('Primary'),
+      'bg-secondary' => $this->t('Secondary'),
+      'bg-light' => $this->t('Light'),
+      'bg-dark' => $this->t('Dark'),
+      'bg-white' => $this->t('White'),
+      'bg-transparent' => $this->t('Transparent'),
+    ];
+  }
+
+}

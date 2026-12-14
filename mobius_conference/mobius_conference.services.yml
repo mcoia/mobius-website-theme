@@ -1,0 +1,5 @@
+
+services:
+  Drupal\mobius_conference\Hook\BootstrapSassHooks:
+    class: Drupal\mobius_conference\Hook\BootstrapSassHooks
+    autowire: true

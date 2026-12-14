@@ -1,0 +1,35 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - filter.format.basic_html
+    - filter.format.full_html
+    - filter.format.plain_text
+    - filter.format.restricted_html
+    - node.type.session
+  module:
+    - text
+id: node.session.field_description
+field_name: field_description
+entity_type: node
+bundle: session
+label: Description
+description: "Enter a short summary, and a longer description. The short one should be just a few sentences. It's what we'd like to use in the print program."
+required: false
+translatable: false
+default_value:
+  -
+    value: '<p>Long one goes here. Seriously, go nuts.</p>'
+    summary: 'A few sentences here.'
+    format: basic_html
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats:
+    - basic_html
+    - restricted_html
+    - full_html
+    - plain_text
+field_type: text_with_summary

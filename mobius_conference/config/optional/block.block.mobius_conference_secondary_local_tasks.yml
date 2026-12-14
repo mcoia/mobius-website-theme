@@ -2,9 +2,9 @@ langcode: en
 status: true
 dependencies:
   theme:
-    - original
-id: original_secondary_local_tasks
-theme: original
+    - mobius_conference
+id: mobius_conference_secondary_local_tasks
+theme: mobius_conference
 region: content
 weight: -4
 provider: null

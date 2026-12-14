@@ -7,7 +7,8 @@ global-styling:
     js/custom.js: {}
   css:
     component:
-      css/style.css: {}
+      css/style.css: { weight: 0 }
+      css/conference.css: { weight: 50 }
   dependencies:
     - core/jquery
     - core/drupal

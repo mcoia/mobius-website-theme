@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:47acc80e-fdb2-490e-8e10-6d38cbffde26'
+  module:
+    - block_content
+    - system
+  theme:
+    - mobius_conference
+id: mobius_conference_conferencedates
+theme: mobius_conference
+region: featured_top
+weight: 0
+provider: null
+plugin: 'block_content:47acc80e-fdb2-490e-8e10-6d38cbffde26'
+settings:
+  id: 'block_content:47acc80e-fdb2-490e-8e10-6d38cbffde26'
+  label: 'Conference Dates'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /node

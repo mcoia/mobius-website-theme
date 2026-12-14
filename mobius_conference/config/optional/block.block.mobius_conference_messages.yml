@@ -4,9 +4,9 @@ dependencies:
   module:
     - system
   theme:
-    - original
-id: original_messages
-theme: original
+    - mobius_conference
+id: mobius_conference_messages
+theme: mobius_conference
 region: highlighted
 weight: -6
 provider: null

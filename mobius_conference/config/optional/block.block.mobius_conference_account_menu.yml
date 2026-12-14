@@ -1,14 +1,14 @@
 langcode: en
-status: true
+status: false
 dependencies:
   config:
     - system.menu.account
   module:
     - system
   theme:
-    - original
-id: original_account_menu
-theme: original
+    - mobius_conference
+id: mobius_conference_account_menu
+theme: mobius_conference
 region: secondary_menu
 weight: -7
 provider: null

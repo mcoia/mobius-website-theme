@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies: {  }
+name: speaker
+label: Frontpage
+effects:
+  91286e27-633b-4597-88ee-c4570d7084c1:
+    uuid: 91286e27-633b-4597-88ee-c4570d7084c1
+    id: image_scale
+    weight: 1
+    data:
+      width: 910
+      height: null
+      upscale: true

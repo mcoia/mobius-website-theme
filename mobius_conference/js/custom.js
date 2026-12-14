@@ -7,7 +7,7 @@
 
   'use strict';
 
-  Drupal.behaviors.original = {
+  Drupal.behaviors.mobius_conference = {
     attach: function(context, settings) {
 
       // Custom code here

@@ -1,8 +1,8 @@
 {
-	"name": "drupal/original",
+	"name": "drupal/mobius_conference",
 	"type": "drupal-theme",
 	"description": "SASS subtheme for Bootstrap Theme.",
-	"homepage": "http://drupal.org/project/original",
+	"homepage": "http://drupal.org/project/mobius_conference",
 	"license": "GPL-2.0+",
 	"require": {
 		"drupal/bootstrap": ">=5.1.3"

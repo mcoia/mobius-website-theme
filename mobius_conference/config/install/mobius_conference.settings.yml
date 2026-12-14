@@ -1,6 +1,3 @@
-# Library.
-# ----------------------------
-bootstrap_library: 'production'
 # Layout.
 # ----------------------------
 bootstrap_sidebar_position: 'both'
@@ -22,11 +19,11 @@ bootstrap_button_outline: 0
 
 # Navbar.
 # ----------------------------
-bootstrap_navbar_toggle: 'navbar-toggleable-lg'
+bootstrap_navbar_toggle: 'navbar-toggleable-md'
 bootstrap_navbar_container: 'navbar-toggleable-md'
 bootstrap_navbar_top_position: ''
 bootstrap_navbar_top_color: 'navbar-dark'
-bootstrap_navbar_top_background: ''
+bootstrap_navbar_top_background: 'bg-primary'
 bootstrap_navbar_position: ''
 bootstrap_navbar_color: 'navbar-dark'
 bootstrap_navbar_background: 'bg-primary'
@@ -37,14 +34,19 @@ bootstrap_messages_widget: 'toasts'
 
 # Form.
 # ----------------------------
-bootstrap_radio: 'custom'
 bootstrap_checkbox: 'switch'
-bootstrap_select: 'custom'
-bootstrap_file: 'custom'
 
 # Colors.
 # ----------------------------
+bootstrap_enable_color: true
+bootstrap_base_primary_color: '#002856'
+bootstrap_base_secondary_color: '#0099a8'
+
 bootstrap_system_messages: 'messages_light'
+
+bootstrap_h1_color: 'bg-primary'
+bootstrap_h2_color: 'bg-primary'
+bootstrap_h3_color: 'bg-primary'
 
 # Tables.
 # ----------------------------

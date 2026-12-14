@@ -6,9 +6,9 @@ dependencies:
   module:
     - system
   theme:
-    - original
-id: original_main_menu
-theme: original
+    - mobius_conference
+id: mobius_conference_main_menu
+theme: mobius_conference
 region: primary_menu
 weight: -6
 provider: null

@@ -4,9 +4,9 @@ dependencies:
   module:
     - system
   theme:
-    - original
-id: original_site_branding
-theme: original
+    - mobius_conference
+id: mobius_conference_site_branding
+theme: mobius_conference
 region: header
 weight: -7
 provider: null
@@ -16,7 +16,7 @@ settings:
   label: 'Site branding'
   label_display: '0'
   provider: system
-  use_site_logo: true
-  use_site_name: true
+  use_site_logo: false
+  use_site_name: false
   use_site_slogan: false
 visibility: {  }

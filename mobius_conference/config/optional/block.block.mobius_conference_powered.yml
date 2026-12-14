@@ -4,9 +4,9 @@ dependencies:
   module:
     - system
   theme:
-    - original
-id: original_powered
-theme: original
+    - mobius_conference
+id: mobius_conference_powered
+theme: mobius_conference
 region: footer_fifth
 weight: -7
 provider: null

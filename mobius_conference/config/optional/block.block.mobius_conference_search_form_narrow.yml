@@ -4,9 +4,9 @@ dependencies:
   module:
     - search
   theme:
-    - original
-id: original_search_form_narrow
-theme: original
+    - mobius_conference
+id: mobius_conference_search_form_narrow
+theme: mobius_conference
 region: sidebar_first
 weight: -7
 provider: null
